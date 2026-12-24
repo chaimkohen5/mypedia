@@ -1,0 +1,44 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: "Segoe UI", "Noto Sans Hebrew", Arial, sans-serif;
+  line-height: 1.65; color: #202122; background: #fff;
+}
+.topbar {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center;
+  padding: .6rem 1rem; border-bottom: 1px solid #a7d7f9; background: #f6f8fa;
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { font-size: 1.3rem; font-weight: 700; color: #202122; text-decoration: none; }
+.topbar nav { display: flex; gap: 1rem; }
+.topbar nav a { color: #0645ad; text-decoration: none; }
+.topbar nav a:hover { text-decoration: underline; }
+.topsearch { margin-inline-start: auto; }
+.topsearch input, #search-q {
+  padding: .35rem .6rem; border: 1px solid #a2a9b1; border-radius: 2px; font: inherit;
+}
+main { max-width: 52rem; margin: 0 auto; padding: 1rem 1.2rem 3rem; }
+h1 { font-family: Georgia, "Noto Serif Hebrew", serif; font-weight: 500; border-bottom: 1px solid #a2a9b1; padding-bottom: .3rem; }
+h2 { font-family: Georgia, "Noto Serif Hebrew", serif; font-weight: 500; border-bottom: 1px solid #eaecf0; padding-bottom: .2rem; margin-top: 1.6em; }
+a { color: #0645ad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.meta { color: #54595d; font-size: .9rem; }
+.summary { font-size: 1.05rem; }
+ul.index { columns: 2; column-gap: 2rem; padding-inline-start: 1.2rem; }
+@media (max-width: 640px) { ul.index { columns: 1; } }
+.results li { margin-bottom: .8rem; }
+footer { border-top: 1px solid #eaecf0; color: #54595d; font-size: .85rem; padding: 1rem; text-align: center; }
+/* Unresolved wiki-link: plain text until the manifest proves the target exists. */
+.wl { color: inherit; }
+a.wl { color: #0645ad; cursor: pointer; }
+a.wl:focus-visible { outline: 2px solid #0645ad; outline-offset: 2px; }
+.wl-pop {
+  position: absolute; z-index: 50; max-width: min(22rem, 90vw);
+  background: #fff; border: 1px solid #a2a9b1; border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.18); padding: .7rem .9rem;
+}
+.wl-pop .pop-title { font-weight: 700; margin-bottom: .3rem; }
+.wl-pop .pop-summary { font-size: .92rem; color: #333; }
+.wl-pop .pop-open { display: inline-block; margin-top: .5rem; font-size: .9rem; }
+#search-form { display: flex; gap: .5rem; }
+#search-form button { padding: .35rem 1rem; font: inherit; cursor: pointer; }
